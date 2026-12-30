@@ -30,10 +30,10 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   ]),
   sourceFileCount: 5,
   sourceFiles: Object.freeze([
-    'src/domain/shareablePedigreeCard.ts',
-    'src/domain/breederShowcase.ts',
-    'src/domain/photoWatermark.ts',
     'src/components/Watermark.tsx',
     'src/components/animalPhotoGallery/AnimalPhotoShowcase.tsx',
+    'src/domain/breederShowcase.ts',
+    'src/domain/photoWatermark.ts',
+    'src/domain/shareablePedigreeCard.ts',
   ]),
 });
