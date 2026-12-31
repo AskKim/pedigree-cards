@@ -27,9 +27,9 @@ import {
   applyPrintCardLabels,
   getPrintCardLabels,
   type PrintCardLanguage,
-} from '../domain/printCardTranslations';
-import { ModuleOwned } from './ModuleOwned';
-import type { PrintPreviewModalProps } from './print-preview/printPreviewTypes';
+} from '@askkim/pedigree-host/domain/printCardTranslations';
+import { ModuleOwned } from '@askkim/pedigree-host/components/ModuleOwned';
+import type { PrintPreviewModalProps } from '@askkim/pedigree-host/components/print-preview/printPreviewTypes';
 
 const STORAGE_KEY = 'pedigree-photo-watermark-v1';
 const POSITIONS = PHOTO_WATERMARK_POSITIONS.map((entry) => entry.value);

@@ -9,7 +9,7 @@
  * it never reads, rewrites or re-encodes stored photo bytes.
  */
 
-import { escapeSafeHtml } from './inputSanitization';
+import { escapeSafeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
 
 export const PHOTO_WATERMARK_MAX_CHARS = 48;
 

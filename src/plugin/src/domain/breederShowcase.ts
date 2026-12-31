@@ -21,11 +21,11 @@
 import {
   AnimalWithdrawalEvaluation,
   buildWithdrawalByAnimalMap,
-} from './alerts';
-import { formatCompactCarrierDisclosure } from './carrierGenetics';
-import { formatGenotypeArray } from './geneticsEngine';
-import { formatGrandChampionNumber } from './grandChampionLabel';
-import { SHOWCASE_BREAKPOINT_PX } from './styleTokens';
+} from '@askkim/pedigree-host/domain/alerts';
+import { formatCompactCarrierDisclosure } from '@askkim/pedigree-host/domain/carrierGenetics';
+import { formatGenotypeArray } from '@askkim/pedigree-host/domain/geneticsEngine';
+import { formatGrandChampionNumber } from '@askkim/pedigree-host/domain/grandChampionLabel';
+import { SHOWCASE_BREAKPOINT_PX } from '@askkim/pedigree-host/domain/styleTokens';
 import {
   escapeSafeHtml,
   foldSearchText,
@@ -34,7 +34,7 @@ import {
   sanitizeSafeRasterImageDataUrl,
   sanitizeSingleLineText,
   slugifySegment as sanitizeShowcaseFileSlug,
-} from './inputSanitization';
+} from '@askkim/pedigree-host/domain/inputSanitization';
 import {
   Animal,
   AnimalPhoto,
@@ -51,18 +51,18 @@ import {
   resolveSpeciesWeightUnit,
   todayDateIso,
   YMD_DATE,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 import {
   buildPedigreeSlots,
   buildSpeciesHerdMap,
   calculateAnimalCoi,
   getPedigreeCompletenessSummary,
   PedigreeSlot,
-} from './pedigreeCalculator';
+} from '@askkim/pedigree-host/domain/pedigreeCalculator';
 import {
   PedigreeColorPresetId,
   resolvePedigreePrintTheme,
-} from './pedigreePrintStyles';
+} from '@askkim/pedigree-host/domain/pedigreePrintStyles';
 import { renderQrSvg } from './qrCode';
 import { computeAnimalShowSummary, formatLegCount } from './showResults';
 import { buildWoolHarvestSummaryByAnimalId, formatWoolWeightSummary } from './woolFiber';

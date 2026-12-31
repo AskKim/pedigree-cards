@@ -7,9 +7,9 @@
  */
 import { Camera, Check, ChevronLeft, ChevronRight, Maximize2, Star, Trash2 } from 'lucide-react';
 import type { Dispatch, RefObject, SetStateAction } from 'react';
-import type { Animal, AnimalPhoto } from '../../domain/models';
-import { formatByteSizePure } from '../../domain/imageOptimizationSpec';
-import { RESTORE_PHOTO_HINT } from './galleryText';
+import type { Animal, AnimalPhoto } from '@askkim/pedigree-host/domain/models';
+import { formatByteSizePure } from '@askkim/pedigree-host/domain/imageOptimizationSpec';
+import { RESTORE_PHOTO_HINT } from '@askkim/pedigree-host/components/animalPhotoGallery/galleryText';
 
 export interface AnimalPhotoShowcaseProps {
   activePhoto: AnimalPhoto;

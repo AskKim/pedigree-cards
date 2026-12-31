@@ -16,9 +16,9 @@
  * 100% pure TypeScript with zero browser DOM (`window`, `document`) calls.
  */
 
-import { buildPedigreeSubjectGenetics } from './carrierGenetics';
-import { PEDIGREE_CARD_BREAKPOINT_PX } from './styleTokens';
-import { SLUG_NON_ALNUM_PATTERN, escapeSafeHtml, sanitizeSafeRasterImageDataUrl } from './inputSanitization';
+import { buildPedigreeSubjectGenetics } from '@askkim/pedigree-host/domain/carrierGenetics';
+import { PEDIGREE_CARD_BREAKPOINT_PX } from '@askkim/pedigree-host/domain/styleTokens';
+import { SLUG_NON_ALNUM_PATTERN, escapeSafeHtml, sanitizeSafeRasterImageDataUrl } from '@askkim/pedigree-host/domain/inputSanitization';
 import {
   Animal,
   WorkspaceSettings,
@@ -30,20 +30,20 @@ import {
   resolveSpeciesProfile,
   resolveSpeciesWeightUnit,
   SpeciesProfile,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 import {
   buildPedigreeSlots,
   buildSpeciesHerdMap,
   calculateAnimalCoi,
   PedigreeSlot,
-} from './pedigreeCalculator';
-import { describeDocumentDepth, resolveDocumentPedigreeDepth } from './pedigreeDepthRules';
-import { resolvePedigreePrintTheme } from './pedigreePrintStyles';
+} from '@askkim/pedigree-host/domain/pedigreeCalculator';
+import { describeDocumentDepth, resolveDocumentPedigreeDepth } from '@askkim/pedigree-host/domain/pedigreeDepthRules';
+import { resolvePedigreePrintTheme } from '@askkim/pedigree-host/domain/pedigreePrintStyles';
 import { buildAnimalProfileDeepLink, renderQrSvg } from './qrCode';
 import { computeAnimalShowSummary, formatLegCount } from './showResults';
-import { formatGrandChampionNumber } from './grandChampionLabel';
-import { ownershipLine as animalOwnershipLine } from './ownershipAttribution';
-import type { PedigreePrintOptions } from './syncAndExports';
+import { formatGrandChampionNumber } from '@askkim/pedigree-host/domain/grandChampionLabel';
+import { ownershipLine as animalOwnershipLine } from '@askkim/pedigree-host/ownershipAttribution';
+import type { PedigreePrintOptions } from '@askkim/pedigree-host/domain/syncAndExports';
 import {
   AnimalWoolSummary,
   buildWoolHarvestSummaryByAnimalId,
