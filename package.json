@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-cards",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Shareable pedigree cards, breeder showcase/for-sale catalog builders, and photo watermark utilities for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

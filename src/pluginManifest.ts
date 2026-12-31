@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-cards',
-  version: '0.1.0-alpha.2',
+  version: '0.1.0-alpha.3',
   moduleId: 'pedigree-cards',
   kind: 'panel',
   title: 'Shareable Pedigree Cards & Breeder Showcase Plugin',
@@ -28,8 +28,9 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   hostDependencies: Object.freeze([
     '@engine/render/htmlDocument',
   ]),
-  sourceFileCount: 5,
+  sourceFileCount: 6,
   sourceFiles: Object.freeze([
+    'src/domain/breederShowcaseContent.ts',
     'src/components/Watermark.tsx',
     'src/components/animalPhotoGallery/AnimalPhotoShowcase.tsx',
     'src/domain/breederShowcase.ts',
